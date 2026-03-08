@@ -1,0 +1,18 @@
+# computer-agent-local: local computer agent (CPU, Windows, Ollama + smolagents)
+# Python 3.11
+
+# Agent framework and Ollama/LiteLLM
+smolagents[litellm]>=1.0.0
+litellm>=1.0.0
+
+# Local LLM via Ollama (no GPU required)
+# Install Ollama separately and run: ollama pull qwen2.5-coder:7b
+
+# UI
+gradio>=4.0.0
+
+# Computer control (screenshots, mouse, keyboard)
+pyautogui>=0.9.54
+
+# Web search (no API key)
+duckduckgo-search>=4.0.0
